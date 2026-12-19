@@ -1,65 +1,66 @@
-[![Vladimir Korostyshevskiy — AI-generated books, software and apps](./vkorost-social-1280x640-collage-v3.jpg)](https://github.com/vkorost)
+[![Vladimir Korostyshevskiy: AI-generated books, software and apps](./vkorost-social-1280x640-collage-v3.jpg)](https://github.com/vkorost)
 
 ## Books built with Claude Code
 
 I wanted a long, up-to-date read on each of these subjects, could not find one, so I had to build it.
 
-- [weekend-diy-book](https://github.com/vkorost/weekend-diy-book) (Claude Code: The Definitive Guide): a technical book on agentic development with Claude Code, written by Claude Code. Includes the assignment file that produced it, so you can generate your own.
-- [claude-certified-architect-guide](https://github.com/vkorost/claude-certified-architect-guide): a practitioner reference for the Anthropic CCAR-F certification, the Foundations tier, built in Q2 2026, covering all five exam domains across 12 chapters.
-- [claude-certified-architect-professional-guide](https://github.com/vkorost/claude-certified-architect-professional-guide): a practitioner guide for the Anthropic CCAR-P certification, the Professional tier above CCAR-F, built in Q3 2026, covering all 38 objectives across seven exam domains in 21 chapters.
-- [claude-certified-developer-guide](https://github.com/vkorost/claude-certified-developer-guide): a practitioner guide for the Anthropic CCDV-F certification, built in Q3 2026, where a third of the exam turns out not to be about Claude at all.
-- [claude-certified-developer-professional-guide](https://github.com/vkorost/claude-certified-developer-professional-guide): a practitioner guide for the Anthropic CCDV-P certification, the Professional tier above CCDV-F, built in December 2026, where nearly every wrong answer is a mechanism that works perfectly well somewhere else.
-- [google-certified-ai-leader-guide](https://github.com/vkorost/google-certified-ai-leader-guide): a practitioner guide for Google Cloud's Generative AI Leader certification (GAIL), built in Q4 2026, covering all 15 objectives across the four exam sections, where three of those objectives have no product documentation behind them at all.
-- [forward-deployed-engineer-2026](https://github.com/vkorost/forward-deployed-engineer-2026): a Q2 2026 conversion manual for the Forward Deployed Engineer role, ten chapters covering what the work is, the interview architecture, and the conversion path from three adjacent roles (software developer, project manager, engineering manager).
-- [ai-risk-field-guide](https://github.com/vkorost/ai-risk-field-guide): an introduction to the AI risk debate, p(doom) and human extinction, drawn from multiple books, essays and articles as of Q3 2026, packaged as an easy-to-digest ebook.
-- [tracing-edge-book](https://github.com/vkorost/tracing-edge-book) (Tracing the Edge: What Trading Books Leave Out): a Q2 2026 survey of trading edges in the public record, 14 chapters across four parts, sorting strategies by mechanism — who is on the other side of the trade and whether the edge survived being written down.
-- [state-of-ai-observability-2026](https://github.com/vkorost/state-of-ai-observability-2026): a Q2 2026 survey of the state of AI observability in production, using Datadog as the main example.
-- [healthspan-book](https://github.com/vkorost/healthspan-book) (Healthspan, Annotated): a graded survey of the healthspan and longevity field drawn from ~8,900 videos across 13 podcast channels, 16 chapters sorting claims by who said them and how much weight each one can bear.
+- [Claude Certified Developer, Foundations (CCDV-F)](https://github.com/vkorost/claude-certified-developer-guide) ![stars](https://img.shields.io/github/stars/vkorost/claude-certified-developer-guide?style=social) shows what the exam actually asks you to build.
+- [Claude Certified Developer, Professional (CCDV-P)](https://github.com/vkorost/claude-certified-developer-professional-guide) ![stars](https://img.shields.io/github/stars/vkorost/claude-certified-developer-professional-guide?style=social) explains why, on this exam, the obvious answer is usually wrong.
+- [Claude Certified Architect, Foundations (CCAR-F)](https://github.com/vkorost/claude-certified-architect-guide) ![stars](https://img.shields.io/github/stars/vkorost/claude-certified-architect-guide?style=social) covers the patterns, pitfalls and production trade-offs the exam is built around.
+- [Claude Certified Architect, Professional (CCAR-P)](https://github.com/vkorost/claude-certified-architect-professional-guide) ![stars](https://img.shields.io/github/stars/vkorost/claude-certified-architect-professional-guide?style=social) walks through the decisions the exam tests and explains why each one goes the way it does.
+- [Google Generative AI Leader (GAIL)](https://github.com/vkorost/google-certified-ai-leader-guide) ![stars](https://img.shields.io/github/stars/vkorost/google-certified-ai-leader-guide?style=social) covers what the exam actually asks a leader to decide.
 
-## Tools I built to collect the data for the book projects
+- [Claude Code: The Definitive Guide to Agentic Development](https://github.com/vkorost/weekend-diy-book) ![stars](https://img.shields.io/github/stars/vkorost/weekend-diy-book?style=social) is written for experienced Claude Code users, and comes with the assignment file that produced it, so that you can generate your own guide from the constantly changing API pages. That project gives you a basic idea of how all the other books here are built.
+- [The Forward Deployed Engineer: A Q2 2026 Conversion Manual](https://github.com/vkorost/forward-deployed-engineer-2026) ![stars](https://img.shields.io/github/stars/vkorost/forward-deployed-engineer-2026?style=social) aggregates books, interviews, podcasts, job listings and earnings calls, and describes what the job is and how people get into it.
+- [The State of AI Observability: Q2 2026](https://github.com/vkorost/state-of-ai-observability-2026) goes through the list of AI-related incidents and explains how they could have been prevented with the features available in the current tools and what the existing monitoring misses in LLM, RAG and agent systems.
+
+- [Why Would It Keep Making Paperclips? A Field Guide to the AI Risk Debate](https://github.com/vkorost/ai-risk-field-guide) aggregates the most important books and articles on the subject and describes how and why AI might harm us, and how likely each scenario is.
+- [Healthspan, Annotated: A Thousand Hours of Health Podcasts, Distilled](https://github.com/vkorost/healthspan-book) goes through approximately 9K episodes of the most popular YouTube health podcasts, finds what they agree on, and advises how much weight each claim actually deserves.
+- [Tracing the Edge: What Trading Books Leave Out](https://github.com/vkorost/tracing-edge-book) ![stars](https://img.shields.io/github/stars/vkorost/tracing-edge-book?style=social) surveys publicly available trading strategies and tells you whether and why known strategies work, whether they still do, and who loses on the other side.
+
+## Tools I built to collect the data for the books
 
 These tools have one purpose: produce data in Markdown for easy LLM digestion.
 
-- [site2vault](https://github.com/vkorost/site2vault): mirrors any website into a linked Obsidian vault with a machine-readable manifest for section-level agent reads.
+- [site2vault](https://github.com/vkorost/site2vault) ![stars](https://img.shields.io/github/stars/vkorost/site2vault?style=social): mirrors any website into a linked Obsidian vault with a machine-readable manifest for section-level agent reads.
 - [obsidian-site2vault](https://github.com/vkorost/obsidian-site2vault): Obsidian plugin that wraps the site2vault CLI and streams crawl progress into a log view.
 - [pdf2md](https://github.com/vkorost/pdf2md): PDF to Markdown, auto-routing per page between text extraction and OCR; batch mode.
-- [ebook2md](https://github.com/vkorost/ebook2md): EPUB, PDF, FB2, and DJVU to clean Markdown, in batch.
-- [ytubefetch](https://github.com/vkorost/ytubefetch): Windows app for batch-downloading YouTube subtitles as AI-ready transcripts. Also fetches audio and video if needed.
+- [ebook2md](https://github.com/vkorost/ebook2md) ![stars](https://img.shields.io/github/stars/vkorost/ebook2md?style=social): EPUB, PDF, FB2, and DJVU to clean Markdown, in batch.
+- [ytubefetch](https://github.com/vkorost/ytubefetch) ![stars](https://img.shields.io/github/stars/vkorost/ytubefetch?style=social): Windows app for batch-downloading YouTube subtitles as AI-ready transcripts. Also fetches audio and video if needed.
 - [mp3-transcribe](https://github.com/vkorost/mp3-transcribe): local transcription of audio where subtitles are not available, with each speaker labeled.
 
 ## Laser dry-fire training
 
-A game, and the book-length research that came before it. The book surveys everybody else's products; the app is what I built after reading it.
-
-- [screenplink](https://github.com/vkorost/screenplink): a laser dry-fire shooting game where the target is the matte monitor you already own. A 60fps webcam watches the screen from one side, and a laser trainer pistol leaves bullet holes where you hit. Nine drills, a seventeen-round magazine, a score that is points per second, and a two-player split screen.
-- [laser-dry-fire-field-guide](https://github.com/vkorost/laser-dry-fire-field-guide) (Laser Training for Home Shooters): a Q4 2026 survey of the laser dry-fire category across 16 chapters: the apps, the targets, the sensors and what the scoring and the timers actually measure. Built from vendor documentation and owner reports, with every claim traced to the page it came from.
+- [screenplink](https://github.com/vkorost/screenplink) ![stars](https://img.shields.io/github/stars/vkorost/screenplink?style=social): a laser dry-fire shooting game where the target is the matte monitor (or matte TV) you already own. A 60fps webcam watches the screen, and a laser trainer pistol leaves bullet holes where you hit. [Video](https://youtu.be/tg2Bt8K5IE0) explains it much better than words.
+- [Laser Training for Home Shooters](https://github.com/vkorost/laser-dry-fire-field-guide): a Q4 2026 survey of the laser dry-fire apps, targets and sensors, which I conducted before building [screenplink](https://github.com/vkorost/screenplink) to understand the landscape. Built from vendor documentation and owner reports, with every claim traced to the page it came from.
 
 ## MCP servers
 
-Embedded HTTP servers that expose a running desktop application's UI to AI agents as structured JSON: the desktop equivalent of browser DevTools.
+Expose a running desktop application's UI to AI agents: the desktop equivalent of browser DevTools.
 
-- [java-swing-mcp](https://github.com/vkorost/java-swing-mcp): structured agent access to any Java Swing application: component tree, element state, executable actions, screenshots, and WCAG contrast checks.
-- [wpf-mcp](https://github.com/vkorost/wpf-mcp): the same pattern for WPF via the UI Automation API; built to develop and debug [ytubefetch](https://github.com/vkorost/ytubefetch).
+- [Java Swing MCP Server](https://github.com/vkorost/java-swing-mcp) ![stars](https://img.shields.io/github/stars/vkorost/java-swing-mcp?style=social): structured agent access to any Java Swing application: component tree, element state, executable actions, screenshots, and WCAG contrast checks.
+- [WPF MCP Server](https://github.com/vkorost/wpf-mcp): the same pattern for WPF via the UI Automation API; built to develop and debug [ytubefetch](https://github.com/vkorost/ytubefetch).
+
+## Travel photography
+
+My current camera is the **Canon EOS R5 Mark II**, and in order to learn the camera the most efficient way I built one manual for [photography](https://github.com/vkorost/canon-r5ii-travel-photography-guide) and one for [video](https://github.com/vkorost/canon-r5ii-travel-video-guide).
+
+I use the following plugins, which I built specifically for my photo workflow, on every single photo batch I take:
+
+- [lightroom-auto-settings-plugin](https://github.com/vkorost/lightroom-auto-settings-plugin): batch-applies Transform Auto and Auto Settings in Lightroom Classic, an action Adobe never exposed to the SDK; run on every new set of photos.
+- [lightroom-geotag-timeline-plugin](https://github.com/vkorost/lightroom-geotag-timeline-plugin) ![stars](https://img.shields.io/github/stars/vkorost/lightroom-geotag-timeline-plugin?style=social): adds GPS coordinates and location names (city, state, country) to photos using your Google Timeline location history; this is for people who have cameras without built-in GPS.
 
 ## Daily report
 
-A self-running daily news briefing and the comedian voices it closes with.
-
-- [claude-daily-news-report](https://github.com/vkorost/claude-daily-news-report): a Claude Code pipeline that fetches eight news sources, filters them through editorial rules, and assembles a structured daily briefing, capped with a rotating comedian's take on the day's news; runs unattended on a schedule.
-- [claude-standup-skills](https://github.com/vkorost/claude-standup-skills): seven comedian-voice Claude skills that supply the briefing's closing monologue, one voice per day on rotation; the report reads them automatically when installed and still runs without them.
-
-## Lightroom plugins
-
-- [lightroom-auto-settings-plugin](https://github.com/vkorost/lightroom-auto-settings-plugin): batch-applies Transform Auto and Auto Settings in Lightroom Classic, an action Adobe never exposed to the SDK; run on every new set of photos.
-- [lightroom-geotag-timeline-plugin](https://github.com/vkorost/lightroom-geotag-timeline-plugin): adds GPS coordinates and location names (city, state, country) to photos using your Google Timeline location history, this is for people who have cameras without built-in GPS.
+The [daily news briefing](https://github.com/vkorost/claude-daily-news-report) ![stars](https://img.shields.io/github/stars/vkorost/claude-daily-news-report?style=social) is a Claude Code pipeline that runs on a schedule, pulls the day's news from several sources and ends with a comedian's take on the day. The comedians are [Claude skills](https://github.com/vkorost/claude-standup-skills) ![stars](https://img.shields.io/github/stars/vkorost/claude-standup-skills?style=social) that write in the voices of stand-ups, a different one each day.
 
 ## Audio
 
 A small audio toolchain. Each tool stands alone; chained together they turn a folder of MP3s into a finished offline radio station.
 
-- [mp3-norm](https://github.com/vkorost/mp3-norm): loudness-normalize a folder (EBU R128) so no track is louder or quieter than the next.
-- [mp3-trim](https://github.com/vkorost/mp3-trim): detect where the music ends and cut the trailing non-music (talk, applause, dead air) off the tail of each file; music in the middle is left untouched.
-- [mp3-radio](https://github.com/vkorost/mp3-radio): the capstone. Turns a folder of MP3s into an offline radio station: writes a comedian-voiced DJ intro for every track, renders each to speech, and assembles an ordered folder any screenless player can play. Uses [claude-standup-skills](https://github.com/vkorost/claude-standup-skills) for the rotating DJ personas.
+- [MP3 Loudness Normalizer](https://github.com/vkorost/mp3-norm): loudness-normalize a folder (EBU R128) so no track is louder or quieter than the next.
+- [MP3 Tail Trimmer](https://github.com/vkorost/mp3-trim): detect where the music ends and cut the trailing non-music (talk, applause, dead air) off the tail of each file; music in the middle is left untouched.
+- [Offline Radio Station Builder](https://github.com/vkorost/mp3-radio): the capstone. Turns a folder of MP3s into an offline radio station: writes a comedian-voiced DJ intro for every track, renders each to speech, and assembles an ordered folder any screenless player can play. Uses [claude-standup-skills](https://github.com/vkorost/claude-standup-skills) for the rotating DJ personas.
 
 ## A note on platforms
 
