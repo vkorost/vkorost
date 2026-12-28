@@ -50,7 +50,7 @@ I use the following Lightroom plugins, which I built specifically for my photo w
 - [lightroom-auto-settings-plugin](https://github.com/vkorost/lightroom-auto-settings-plugin): batch-applies Transform Auto and Auto Settings in Lightroom Classic, an action Adobe never exposed to the SDK; run on every new set of photos.
 - [lightroom-geotag-timeline-plugin](https://github.com/vkorost/lightroom-geotag-timeline-plugin) <img src="https://img.shields.io/github/stars/vkorost/lightroom-geotag-timeline-plugin?style=flat-square&label=%E2%98%85&labelColor=30363d&color=30363d" height="14">: adds GPS coordinates and location names (city, state, country) to photos using your Google Timeline location history; this is for people who have cameras without built-in GPS.
 
-[Microstock and the Race to the Bottom](https://github.com/vkorost/microstock-race-to-the-bottom) is a short book about the history of the microstock business, in which I modestly participated for 20+ years. The book attempts to explain what happened to photographers' earnings, and why the money that was there at the start of the 2010s had largely gone by the early 2020s — for the photographers, while the agencies' revenue per sale rose.
+[Microstock and the Race to the Bottom](https://github.com/vkorost/microstock-race-to-the-bottom) is a short book about the history of the microstock business, in which I modestly participated for 20+ years as a contributing photographer. The book attempts to explain what happened to photographers' earnings, and why the money that was still there at the start of the 2010s had largely gone by the early 2020s for the contributors, while the agencies' revenue per sale rose.
 
 ## Daily report
 
