@@ -45,12 +45,12 @@ Expose a running desktop application's UI to AI agents: the desktop equivalent o
 
 My current camera is the **Canon EOS R5 Mark II**, and in order to learn the camera the most efficient way I built one manual for [photography](https://github.com/vkorost/canon-r5ii-travel-photography-guide) and one for [video](https://github.com/vkorost/canon-r5ii-travel-video-guide).
 
-I use the following plugins, which I built specifically for my photo workflow, on every single photo batch I take:
+I use the following Lightroom plugins, which I built specifically for my photo workflow, on every single photo batch I take:
 
 - [lightroom-auto-settings-plugin](https://github.com/vkorost/lightroom-auto-settings-plugin): batch-applies Transform Auto and Auto Settings in Lightroom Classic, an action Adobe never exposed to the SDK; run on every new set of photos.
 - [lightroom-geotag-timeline-plugin](https://github.com/vkorost/lightroom-geotag-timeline-plugin) <img src="https://img.shields.io/github/stars/vkorost/lightroom-geotag-timeline-plugin?style=flat-square&label=%E2%98%85&labelColor=30363d&color=30363d" height="14">: adds GPS coordinates and location names (city, state, country) to photos using your Google Timeline location history; this is for people who have cameras without built-in GPS.
 
-I also wrote the history of the business those photographs get sold into. [Microstock and the Race to the Bottom: A History of Microstock Photography and the Arithmetic That Followed](https://github.com/vkorost/microstock-race-to-the-bottom) traces the trade from the stock-disc market of the 1990s to generative image models, in ten chapters and twenty-five charts built from company filings, regulator files and the published accounts of named contributors. The rates mostly held; what collapsed was the number of sales any one photograph could expect.
+[Microstock and the Race to the Bottom](https://github.com/vkorost/microstock-race-to-the-bottom) is a short book about the history of the microstock business, in which I modestly participated for 20+ years. The book attempts to explain what happened to photographers' earnings, and why the money that was there at the start of the 2010s had largely gone by the early 2020s — for the photographers, while the agencies' revenue per sale rose.
 
 ## Daily report
 
