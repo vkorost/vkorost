@@ -1,6 +1,8 @@
 [![Vladimir Korostyshevskiy: AI-generated books, software and apps](./vkorost-social-1280x640-collage-v3.jpg)](https://github.com/vkorost)
 
-## Books built with Claude Code
+---
+
+## [<img src="https://api.iconify.design/fa6-solid/book.svg?color=%23528DD7&height=22" height="22" alt="Books">](https://github.com/vkorost) Books built with Claude Code
 
 I wanted a long, up-to-date read on each of these subjects, could not find one, so I had to build it.
 
@@ -18,7 +20,9 @@ I wanted a long, up-to-date read on each of these subjects, could not find one, 
 - [Healthspan, Annotated: A Thousand Hours of Health Podcasts, Distilled](https://github.com/vkorost/healthspan-book) goes through approximately 9K episodes of the most popular YouTube health podcasts, finds what they agree on, and advises how much weight each claim actually deserves.
 - [Tracing the Edge: What Trading Books Leave Out](https://github.com/vkorost/tracing-edge-book) <img src="https://img.shields.io/github/stars/vkorost/tracing-edge-book?style=flat-square&label=%E2%98%85&labelColor=30363d&color=30363d" height="14"> surveys publicly available trading strategies and tells you whether and why known strategies work, whether they still do, and who loses on the other side.
 
-## Tools I built to collect the data for the books
+---
+
+## [<img src="https://api.iconify.design/fa6-solid/person-digging.svg?color=%23528DD7&height=22" height="22" alt="Tools">](https://github.com/vkorost) Tools I built to collect the data for the books
 
 These tools have one purpose: produce data in Markdown for easy LLM digestion.
 
@@ -29,19 +33,25 @@ These tools have one purpose: produce data in Markdown for easy LLM digestion.
 - [ytubefetch](https://github.com/vkorost/ytubefetch) <img src="https://img.shields.io/github/stars/vkorost/ytubefetch?style=flat-square&label=%E2%98%85&labelColor=30363d&color=30363d" height="14">: Windows app for batch-downloading YouTube subtitles as AI-ready transcripts. Also fetches audio and video if needed.
 - [mp3-transcribe](https://github.com/vkorost/mp3-transcribe): local transcription of audio where subtitles are not available, with each speaker labeled.
 
-## Laser dry-fire training
+---
+
+## [<img src="https://api.iconify.design/fa6-solid/bullseye.svg?color=%23528DD7&height=22" height="22" alt="Target">](https://github.com/vkorost) Laser dry-fire training
 
 - [screenplink](https://github.com/vkorost/screenplink) <img src="https://img.shields.io/github/stars/vkorost/screenplink?style=flat-square&label=%E2%98%85&labelColor=30363d&color=30363d" height="14">: a laser dry-fire shooting game where the target is the matte monitor (or matte TV) you already own. A 60fps webcam watches the screen, and a laser trainer pistol leaves bullet holes where you hit. [Video](https://youtu.be/tg2Bt8K5IE0) explains it much better than words.
 - [Laser Training for Home Shooters](https://github.com/vkorost/laser-dry-fire-field-guide): a Q4 2026 survey of the laser dry-fire apps, targets and sensors, which I conducted before building [screenplink](https://github.com/vkorost/screenplink) to understand the landscape. Built from vendor documentation and owner reports, with every claim traced to the page it came from.
 
-## MCP servers
+---
+
+## [<img src="https://api.iconify.design/fa6-solid/server.svg?color=%23528DD7&height=22" height="22" alt="Server">](https://github.com/vkorost) MCP servers
 
 Expose a running desktop application's UI to AI agents: the desktop equivalent of browser DevTools.
 
 - [Java Swing MCP Server](https://github.com/vkorost/java-swing-mcp) <img src="https://img.shields.io/github/stars/vkorost/java-swing-mcp?style=flat-square&label=%E2%98%85&labelColor=30363d&color=30363d" height="14">: structured agent access to any Java Swing application: component tree, element state, executable actions, screenshots, and WCAG contrast checks.
 - [WPF MCP Server](https://github.com/vkorost/wpf-mcp): the same pattern for WPF via the UI Automation API; built to develop and debug [ytubefetch](https://github.com/vkorost/ytubefetch).
 
-## Travel photography
+---
+
+## [<img src="https://api.iconify.design/fa6-solid/camera.svg?color=%23528DD7&height=22" height="22" alt="Camera">](https://github.com/vkorost) Travel photography
 
 My current camera is the **Canon EOS R5 Mark II**, and in order to learn the camera the most efficient way I built one manual for [photography](https://github.com/vkorost/canon-r5ii-travel-photography-guide) and one for [video](https://github.com/vkorost/canon-r5ii-travel-video-guide).
 
@@ -54,17 +64,23 @@ I use the following **Lightroom** plugins, which I built specifically for my pho
 
 [adobe-stock-submit-claude-skill](https://github.com/vkorost/adobe-stock-submit-claude-skill) goes through a folder of travel photographs, eliminates the ones that are disqualified on rights or technical grounds, writes the titles and keywords for the rest from the GPS coordinates and from what is visible in the frame, and builds the Adobe Stock upload artifacts so that the only thing I need to do is to upload the batch and click the "Submit" button on the Adobe Stock website.
 
-## Daily report
+---
+
+## [<img src="https://api.iconify.design/fa6-solid/newspaper.svg?color=%23528DD7&height=22" height="22" alt="Newspaper">](https://github.com/vkorost) Daily report
 
 The [daily news briefing](https://github.com/vkorost/claude-daily-news-report) <img src="https://img.shields.io/github/stars/vkorost/claude-daily-news-report?style=flat-square&label=%E2%98%85&labelColor=30363d&color=30363d" height="14"> is a Claude Code pipeline that runs on a schedule, pulls the day's news from several sources and ends with a comedian's take on the day. The comedians are [Claude skills](https://github.com/vkorost/claude-standup-skills) <img src="https://img.shields.io/github/stars/vkorost/claude-standup-skills?style=flat-square&label=%E2%98%85&labelColor=30363d&color=30363d" height="14"> that write in the voices of stand-ups, a different one each day.
 
-## Audio
+---
+
+## [<img src="https://api.iconify.design/fa6-solid/circle-play.svg?color=%23528DD7&height=22" height="22" alt="Play">](https://github.com/vkorost) Audio
 
 A small audio toolchain. Each tool stands alone; chained together they turn a folder of MP3s into a finished offline radio station.
 
 - [MP3 Loudness Normalizer](https://github.com/vkorost/mp3-norm): loudness-normalize a folder (EBU R128) so no track is louder or quieter than the next.
 - [MP3 Tail Trimmer](https://github.com/vkorost/mp3-trim): detect where the music ends and cut the trailing non-music (talk, applause, dead air) off the tail of each file; music in the middle is left untouched.
 - [Offline Radio Station Builder](https://github.com/vkorost/mp3-radio): the capstone. Turns a folder of MP3s into an offline radio station: writes a comedian-voiced DJ intro for every track, renders each to speech, and assembles an ordered folder any screenless player can play. Uses [claude-standup-skills](https://github.com/vkorost/claude-standup-skills) for the rotating DJ personas.
+
+---
 
 ## A note on platforms
 
