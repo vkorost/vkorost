@@ -82,7 +82,7 @@ A small audio toolchain. Each tool stands alone; chained together they turn a fo
 
 ---
 
-## A note on platforms
+## [<img src="https://api.iconify.design/fa6-solid/triangle-exclamation.svg?color=%23528DD7&height=22" height="22" alt="Warning">](https://github.com/vkorost) A note on platforms
 
 Everything here exists because I needed it and I use all of it, but only on my own setup: Windows and Android, plus the readers and tablets I own. None of it has been tested on macOS, iOS, Linux or other platforms. If you want to run one of these somewhere I have not, the quickest route is to hand the repo to Claude Code, Codex, or whatever agent you use and have it adapt the project to your environment.
 
